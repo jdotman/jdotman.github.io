@@ -1,6 +1,6 @@
 {
   "leaderboard_id": "ClassicExpertScoreWeekly",
-  "fetched_at": "2026-12-04T13:11:12Z",
+  "fetched_at": "2026-12-04T13:22:01Z",
   "records": [
     {
       "rank": 1,
@@ -13,7 +13,7 @@
       "create_time": "2026-12-01T04:08:19Z",
       "update_time": "2026-12-01T04:08:19Z",
       "steam_id": "76561198099710473",
-      "avatar_medium": null
+      "avatar_medium": "https://avatars.fastly.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg"
     }
   ]
 }
