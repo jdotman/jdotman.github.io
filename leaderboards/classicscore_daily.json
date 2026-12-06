@@ -1,5 +1,19 @@
 {
   "leaderboard_id": "ClassicScoreDaily",
-  "fetched_at": "2026-12-05T08:00:01Z",
-  "records": []
+  "fetched_at": "2026-12-06T00:40:01Z",
+  "records": [
+    {
+      "rank": 1,
+      "username": "Blece",
+      "owner_id": "026a2749-8142-4a0d-bd00-608c5e0eba9c",
+      "score": 86252,
+      "subscore": null,
+      "num_score": 1,
+      "metadata": "{\"wpm\": 47.56285714285713, \"level\": 23, \"accuracy\": 0.9771528998242531, \"elapsedMs\": 569586.6999999997, \"startedAtMs\": 1796516949544.3}",
+      "create_time": "2026-12-06T00:38:39Z",
+      "update_time": "2026-12-06T00:38:39Z",
+      "steam_id": "76561198043432568",
+      "avatar_medium": "https://avatars.fastly.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg"
+    }
+  ]
 }
