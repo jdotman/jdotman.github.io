@@ -1,19 +1,5 @@
 {
   "leaderboard_id": "ClassicScoreDaily",
-  "fetched_at": "2026-12-13T05:10:02Z",
-  "records": [
-    {
-      "rank": 1,
-      "username": "StriveFPS",
-      "owner_id": "ad7f5d9e-9428-4dd1-a9ba-7933324f688f",
-      "score": 14383,
-      "subscore": null,
-      "num_score": 1,
-      "metadata": "{\"wpm\": 54.69590909090909, \"level\": 9, \"accuracy\": 0.955607476635514, \"elapsedMs\": 96454.49999999999, \"startedAtMs\": 1797110388323.5}",
-      "create_time": "2026-12-12T21:20:54Z",
-      "update_time": "2026-12-12T21:20:54Z",
-      "steam_id": "76561198216417331",
-      "avatar_medium": "https://avatars.fastly.steamstatic.com/87f2a0eec26c94c1d37d65e54d9ddfa2fa232359_medium.jpg"
-    }
-  ]
+  "fetched_at": "2026-12-13T08:00:02Z",
+  "records": []
 }
