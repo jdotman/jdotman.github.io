@@ -1,19 +1,5 @@
 {
   "leaderboard_id": "ClassicExpertScoreDaily",
-  "fetched_at": "2026-12-23T11:11:01Z",
-  "records": [
-    {
-      "rank": 1,
-      "username": "Jackalhit",
-      "owner_id": "b2dd2d39-94eb-437c-9d0a-ab39599b7803",
-      "score": 1458,
-      "subscore": null,
-      "num_score": 1,
-      "metadata": "{\"wpm\": 55.086666666666666, \"level\": 3, \"accuracy\": 0.9090909090909091, \"elapsedMs\": 8925.200000000012, \"startedAtMs\": 1798024106357.8}",
-      "create_time": "2026-12-23T11:08:37Z",
-      "update_time": "2026-12-23T11:08:37Z",
-      "steam_id": "76561197962350711",
-      "avatar_medium": "https://avatars.fastly.steamstatic.com/3060a68a61e328f87b65a52571e53c28dee44631_medium.jpg"
-    }
-  ]
+  "fetched_at": "2026-12-24T08:00:01Z",
+  "records": []
 }
